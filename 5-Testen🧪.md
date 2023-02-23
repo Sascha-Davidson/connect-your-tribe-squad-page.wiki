@@ -11,4 +11,4 @@ Ik heb geen errors ontvangen vanuit lighthouse.
 <img width="567" alt="image" src="https://user-images.githubusercontent.com/112861160/221051351-f60bfc2f-7a5c-49b1-af57-675cc6865c1b.png">
 
 ## handmatige test
-deze test heb ik gebaseerd op de navigatie van de toetsenboard. Deze had wat isseus met herkenbaarhijd als je er op tab, maar ik heb het geschikt geschikt en duidelijk gemaakt waar je bend.
+deze test heb ik gebaseerd op de navigatie van de toetsenboard. Deze had wat isseus met herkenbaarhijd als je er op tab, maar ik heb het duidelijk gemaakt waar je bend.
