@@ -1,4 +1,4 @@
 FDND squad landings pagina
 
-https://user-images.githubusercontent.com/112861160/221053428-216818af-12f7-489e-b919-7869e8982acf.mp4
+<img width="1920" alt="image" src="https://user-images.githubusercontent.com/112861160/221053561-7078fc1c-cf1e-4ba6-b816-cb154fef25d7.png">
 
