@@ -4,4 +4,6 @@ Na het maken van de schetsen ga je eerst zelf werken aan je eigen squad page. Ha
 
 We maakte een plan wat er verandert kan worden en nog gemaakt moet worden. Ik heb mij zelf een groot onderdeel gegeven om te maken, op deze manier kregen hun 3 de mogelijkheid om de boek animatie te maken. Ik ben meten begonnen met het maken van het menu en sidebar. Hier ben ik ongeveer 1 dag mee bezig geweest. Op de tweede dag (donderdag) dat we samen aan een kaartje werken. Ik keek op de eind pagina en zag niets. [Mohamed ](https://github.com/modous/connect-your-tribe-squad-page) heb ik woensdag de hele dag zien werken om het boek animatie te make, De andere twee waren al om een uur of 12 weg. Ik heb met Mohamed zitten overleggen wat hij van mijn werk vind en of het leukt. Hij heeft er moeite mee om het te maken. Ik heb hem hulp zien vragen aan [stefan](https://github.com/Prolite2003/connect-your-tribe-squad-page). Het is hem niet gelukt maar hij heeft de moeite gedaan om het te laten werken. De andere twee heb ik sinds woensdag middag niet meer gezien.
 
-Ik heb er voorzorcht dat mijn taken af zijn en werken.
+Ik heb er voorzorg dat mijn taken af zijn en werken.
+
+op vrijdag laat iedereen die een mooie website heeft hun website zien. De website van mijn groep had blijkbaar een fout er in zitten waardoor onze website niet gedisplayd kan worden. Na de les van deze dag heb ik de fout er uit gehaald. Ik had tijd vrij en wilde dat het werk als er een grote fout in zit kan ik er van leren dit was niet het geval ik was snel klaar.
