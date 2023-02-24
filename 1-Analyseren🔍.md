@@ -1,7 +1,3 @@
-Bij het begin van de opdracht heb ik gehoord dat we gaan werken met note en api.
-
-Ik heb ik de docs/INSTRUCTIONS.md gekeken wat de opdracht is en wat we moeten makken. Ik ben begonnen met het instaleren van node en daarna ben ik begonnen met het ontwerpen en maken van mijn visite kaartje.
-
 Dit is een team opdracht dat we samen/alleen maken. 
 
 In de squad hebben we naar filter mogelijkheden gekeken met onze telefoons als voorbeeld. Hieruit kregen we resultaten zoals kleur, merk, hoesje, background-image & more. Aan de hand van hoe we het filterde werden de groepen bepaalt waar je verder in gaat werken.
