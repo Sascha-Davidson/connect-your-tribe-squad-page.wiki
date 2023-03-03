@@ -1,4 +1,4 @@
-
+We zijn in het team begonnen met het maken van een lijst voor filter opties. Je kan filteren in twee categorieën dat zijn axact & ambigue. Voor dit project moeten we iets van het ambigue lijst in onze squad page verwerken. Voor dit project leek het mij leuk om iets van onze GitHub repositories mee te nemen aangezien dat ook onze protfolio is. Hier in heb ik zitten zoeken naar leuk ontwerp om dit in te gebruiken.
 
 ![20230224_135329](https://user-images.githubusercontent.com/112861160/221264574-979e5f82-082f-4756-a7d8-30b440ee04e8.jpg)
 
