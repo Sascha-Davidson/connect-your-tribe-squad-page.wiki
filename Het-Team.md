@@ -7,3 +7,7 @@ We maakte een plan wat er verandert kan worden en nog gemaakt moet worden. Ik he
 Ik heb er voorzorg dat mijn taken af zijn en werken.
 
 op vrijdag laat iedereen die een mooie website heeft hun website zien. De website van mijn groep had blijkbaar een fout er in zitten waardoor onze website niet gedisplayd kan worden. Na de les van deze dag heb ik de fout er uit gehaald. Ik had tijd vrij en wilde dat het werkte, als er een grote fout in zit kan ik er van leren dit was niet het geval ik was snel klaar.
+
+Ook gingen wij met elkaar de opdracht bespreken en het met elkaar er over hebben waarom dingen wel en niet goed gingen. Uit dit gesprek heb ik gehaald dat wij te wijnig met elkaar communiceren en niet goed genoeg taakverdeling was. Ik had hierin meer betrokkenheid in kunnen doen, maar hun hadden ook naar mij of [Mohamed ](https://github.com/modous/connect-your-tribe-squad-page) kunnen vragen of er nog iets is dat hun kunnen doen.
+<br><br><br>
+Het samenwerken ging niet super goed en er zijn nog punten dat wij beter moeten doen/leren. Ik ben trots op mijzelf omdat ik heb geprobeerd meer sturing in het team te zeten. De volgende keer probeer ik beter de sturing te doen en duidelijker te zijn in de berichten die ik schrijf.
