@@ -40,7 +40,7 @@ Ik ben nog niet hellemaal te vrede met mijn schetsen. Bij ontwerp 5 heeft de doc
 <img width="100%" alt="image" src="https://user-images.githubusercontent.com/112861160/222975638-43ce67ed-3d6e-4639-85ab-06f13abcd305.png">
 <br><br>
 
-Mij leek mij leuk om iets met physics te werken. Ik weet dat het lastig is, maar als het niet leuk kan ik altijd terug vallen op mijn broertjes [Mohamed ](https://github.com/Calvin-Davidson) om te helpen. Met physics kan ik een stuiterbak maken. Het is een leuk ontwerp met meer kleur en unique resultaat.
+Mij leek mij leuk om iets met physics te werken. Ik weet dat het lastig is, maar als het niet leuk kan ik altijd terug vallen op mijn broertjes [Calvin](https://github.com/Calvin-Davidson) om te helpen. Met physics kan ik een stuiterbak maken. Het is een leuk ontwerp met meer kleur en unique resultaat.
 <br><br>
 <img width="100%" alt="image" src="https://user-images.githubusercontent.com/112861160/222975739-87319dc9-6932-48cb-b013-b9f0c2162770.png">
 
