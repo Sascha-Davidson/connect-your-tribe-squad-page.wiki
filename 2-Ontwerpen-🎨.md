@@ -25,12 +25,22 @@ Dit moet een namaak github worden + een lijst met repositories
 
 ## ontwerp 5/6
 ### nummer 5
+Deze leek mij het leukst om te maken. Het zijn allemaal sterren die over het scherm vliegen zoals een vallende ster. Wij zijn de sterren van de klas en de grootte van de ster word bepaald door de github repositories. Mijn docent rade het me af omdat het een te lastige opdracht is om in twee werken te maken.
+
 ### nummer 6
+Ik weet niet meer wat ik wilde maken zo heb ik een shooting range gemaakt. waarbij de de profiel moet open schieten. De grootte van het doelwit word bepaald door de grootte van de repositories van die profiel.
 
 ![20230223_134204](https://user-images.githubusercontent.com/112861160/221264839-c0f15f62-96de-4b88-bdc5-470fd6d98bbd.jpg)
 
 ## high fidelity ontwerp
 
+Ik ben nog niet hellemaal te vrede met mijn schetsen. Bij ontwerp 5 heeft de docent gezegd dat het lastig om dit te doen in twee weken, maar ik wilde het mij zelf ook niet makkelijk maken. Zo ik heb in illustrator schetsen gemaakt om een leuker idee te bedenken. Hierin heb ik schetsen die mij nog leuk/haalbaar zijn in geplaatst. Ik heb ook zitten kijken naar wat ik al als code heb zodat ik dat kan gebruiken (Mijn visite kaartje, deze heb ik al gemaakt en kan ik zo gebruiken op deze manier heb ik meer tijd over om de rest te maken). 
+<br><br>
+
 <img width="100%" alt="image" src="https://user-images.githubusercontent.com/112861160/222975638-43ce67ed-3d6e-4639-85ab-06f13abcd305.png">
+<br><br>
+
+Mij leek mij leuk om iets met physics te werken. Ik weet dat het lastig is, maar als het niet leuk kan ik altijd terug vallen op mijn broertjes (https://github.com/Calvin-Davidson) om te helpen. Met physics kan ik een stuiterbak maken. Het is een leuk ontwerp met meer kleur en unique ontwerp.
+<br><br>
 <img width="100%" alt="image" src="https://user-images.githubusercontent.com/112861160/222975739-87319dc9-6932-48cb-b013-b9f0c2162770.png">
 
