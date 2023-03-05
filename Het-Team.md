@@ -6,4 +6,4 @@ We maakte een plan wat er verandert kan worden en nog gemaakt moet worden. Ik he
 
 Ik heb er voorzorg dat mijn taken af zijn en werken.
 
-op vrijdag laat iedereen die een mooie website heeft hun website zien. De website van mijn groep had blijkbaar een fout er in zitten waardoor onze website niet gedisplayd kan worden. Na de les van deze dag heb ik de fout er uit gehaald. Ik had tijd vrij en wilde dat het werk als er een grote fout in zit kan ik er van leren dit was niet het geval ik was snel klaar.
+op vrijdag laat iedereen die een mooie website heeft hun website zien. De website van mijn groep had blijkbaar een fout er in zitten waardoor onze website niet gedisplayd kan worden. Na de les van deze dag heb ik de fout er uit gehaald. Ik had tijd vrij en wilde dat het werkte, als er een grote fout in zit kan ik er van leren dit was niet het geval ik was snel klaar.
