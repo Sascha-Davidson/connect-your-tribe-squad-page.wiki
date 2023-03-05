@@ -15,3 +15,8 @@ We zijn in het team begonnen met het maken van een lijst voor filter opties. Je 
 
 ![20230223_134204](https://user-images.githubusercontent.com/112861160/221264839-c0f15f62-96de-4b88-bdc5-470fd6d98bbd.jpg)
 
+## AI ontwerp
+
+<img width="100%" alt="image" src="https://user-images.githubusercontent.com/112861160/222975638-43ce67ed-3d6e-4639-85ab-06f13abcd305.png">
+<img width="100%" alt="image" src="https://user-images.githubusercontent.com/112861160/222975739-87319dc9-6932-48cb-b013-b9f0c2162770.png">
+
